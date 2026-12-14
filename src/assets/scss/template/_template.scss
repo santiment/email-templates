@@ -5,11 +5,11 @@
 body,
 html,
 .body {
-  background: #F7F8FB;
+  background: #f7f8fb;
 }
 
 .container.header {
-  background: #F7F8FB;
+  background: #f7f8fb;
 }
 
 .body-drip {
@@ -46,7 +46,7 @@ table.container.radius {
 }
 
 table.container.radius.academy {
-  background-color: #EDF8F5;
+  background-color: #edf8f5;
 }
 
 table.container {
@@ -55,7 +55,7 @@ table.container {
 }
 
 table.body {
-  background: #F7F8FB;
+  background: #f7f8fb;
   margin: 0 auto;
 }
 
@@ -106,9 +106,8 @@ table.button.radius table td {
   margin-left: 0;
 }
 
-
 .mail-list.arrow-list li {
-  list-style-type: '→';
+  list-style-type: "→";
   list-style-position: outside;
   display: list-item;
   margin-left: 1em;
@@ -119,11 +118,9 @@ table.button.radius table td {
   }
 }
 
-
 .mail-list.arrow-list {
-
-  li>a,
-  li>span {
+  li > a,
+  li > span {
     height: auto;
     display: block;
     text-decoration: none;
@@ -164,7 +161,7 @@ table.button {
 table.button table td a {
   font-weight: 400;
   line-height: 24px;
-  color: #FFFFFF;
+  color: #ffffff;
   text-decoration: none;
   text-align: left;
   display: inline-block;
@@ -174,13 +171,17 @@ table.button table td a {
 }
 
 table.button.ghost table td a {
-  color: #2F354D !important;
-  background-color: #FFFFFF;
-  border: 1px solid #E7EAF3;
+  color: #2f354d !important;
+  background-color: #ffffff;
+  border: 1px solid #e7eaf3;
 }
 
 .social {
   display: inline-block;
+}
+
+a.social {
+  vertical-align: middle;
 }
 
 .social:not(:last-child) {
@@ -194,11 +195,12 @@ table.button.ghost table td a {
 
 .socials th {
   text-align: right;
+  white-space: nowrap;
 }
 
 table.button.facebook table td {
-  background: #3B5998;
-  border-color: #3B5998;
+  background: #3b5998;
+  border-color: #3b5998;
 }
 
 table.button.twitter table td {
@@ -207,8 +209,8 @@ table.button.twitter table td {
 }
 
 table.button.google table td {
-  background: #DB4A39;
-  border-color: #DB4A39;
+  background: #db4a39;
+  border-color: #db4a39;
 }
 
 .wrapper.secondary {
@@ -218,7 +220,6 @@ table.button.google table td {
 .container.secondary {
   background: transparent;
 }
-
 
 .list-item {
   padding: 3px 6px 0 0;
@@ -277,7 +278,7 @@ a {
 
 .gray-border {
   border-radius: 4px;
-  border: 1px solid #E7EAF3;
+  border: 1px solid #e7eaf3;
   text-align: center;
   font-size: 24px;
   line-height: 24px;
@@ -286,7 +287,7 @@ a {
 }
 
 .border {
-  border-bottom: 1px solid #E7EAF3;
+  border-bottom: 1px solid #e7eaf3;
 }
 
 .item-desc {
@@ -330,7 +331,7 @@ table.footer .footer-mb {
 
 .footer a .small,
 .underline {
-  border-bottom: 1px solid #7A859E;
+  border-bottom: 1px solid #7a859e;
 }
 
 .footer .collapse a {
@@ -339,7 +340,7 @@ table.footer .footer-mb {
 
 .signal img {
   margin: 10px 0 0;
-  border: 1px solid #E7EAF3;
+  border: 1px solid #e7eaf3;
   padding: 10px;
   box-sizing: border-box;
 }
@@ -365,42 +366,42 @@ table.footer .footer-mb {
 
 .entitySeprator {
   border: none;
-  border-bottom: 1px solid #E7EAF3;
+  border-bottom: 1px solid #e7eaf3;
 }
 
 .comment-text {
   padding: 16px 20px;
-  background: #F7F8FB;
+  background: #f7f8fb;
   border-radius: 8px;
-  color: #2F354D;
+  color: #2f354d;
   margin-top: 10px;
   margin-bottom: 4px;
 }
 
 .bluebtn {
   padding: 12px 24px;
-  background: #5275FF;
+  background: #5275ff;
   border-radius: 4px;
   border: none;
   color: #fff;
 }
 
 .bluelink {
-  color: #5275FF;
+  color: #5275ff;
 }
 
 .suninfobox {
-  background: #FFF5DA;
+  background: #fff5da;
   border-radius: 6px;
 }
 
 .jungleinfobox {
-  background: #EDF8F5;
+  background: #edf8f5;
   border-radius: 6px;
 }
 
 .greyinfobox {
-  background: #F3F4FA;
+  background: #f3f4fa;
   border-radius: 6px;
 }
 
@@ -424,7 +425,7 @@ table.footer .footer-mb {
 }
 
 .quote {
-  background: #EDF8F5;
+  background: #edf8f5;
   border-radius: 8px;
   padding: 40px 32px;
   text-align: left;
@@ -439,7 +440,7 @@ table.footer .footer-mb {
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
-  color: #2F354D;
+  color: #2f354d;
   margin-bottom: 10px;
 }
 
@@ -449,7 +450,7 @@ table.footer .footer-mb {
   font-weight: 400;
   font-size: 18px;
   line-height: 26px;
-  color: #181B2B;
+  color: #181b2b;
 }
 
 .quote .qfrom {
@@ -458,7 +459,7 @@ table.footer .footer-mb {
   font-weight: 400;
   font-size: 14px;
   line-height: 20px;
-  color: #7A859E;
+  color: #7a859e;
 }
 
 .showmobile {
@@ -529,7 +530,7 @@ table.footer .footer-mb {
 }
 
 .unsub a {
-  color: #7A859E !important;
+  color: #7a859e !important;
 }
 
 .san-token p {
@@ -555,8 +556,8 @@ table.footer .footer-mb {
     padding-right: 16px !important;
   }
 
-  table.body .collapse>tbody>tr>.columns,
-  table.body .collapse>tbody>tr>.column {
+  table.body .collapse > tbody > tr > .columns,
+  table.body .collapse > tbody > tr > .column {
     padding: 0 !important;
   }
 
